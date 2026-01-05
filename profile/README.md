@@ -1,14 +1,7 @@
-_Credit Data Solutions for the 21st Century._
+# Dr. Sarah Chen
 
-[![API_Docs](https://img.shields.io/badge/API_Docs-V2-blue)](https://developers.bloomcredit.io/docs)
-[![Postman_Quickstart](https://img.shields.io/badge/Postman-Quickstart-blue)](https://www.postman.com/bloom-eng/workspace/bloom-v2-quickstart/overview)
-[![Blogs](https://img.shields.io/badge/Press-Blogs-blue)](https://bloomcredit.io/resources/category/blog/)
-[![Contact_Us](https://img.shields.io/badge/Contact-Sales-blue)](https://bloomcredit.io/sales/)
+## Medical Doctor
 
-# Welcome to Bloom Credit
+![Dr. Sarah Chen](dr-sarah-chen.jpg)
 
-Welcome to Bloom Credit. Tap into the power of a single API, whether you're launching, scaling, or refining. Our API is made for developers with simplicity in mind. 
-
-### Documentation and Quickstart
-
-Head over to our [API Documentation](https://developers.bloomcredit.io/docs), and visit our [Quickstart Postman Collection](https://www.postman.com/bloom-eng/workspace/bloom-v2-quickstart/overview)
+Dr. Sarah Chen is a dedicated medical professional committed to providing high-quality patient care.
